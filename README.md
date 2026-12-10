@@ -316,18 +316,37 @@ LearnPro-EdTech-SQL-Analysis/
 
 ```
 
+## Screenshots
+
+### Database Structure
+![Database Structure](screenshots/01_Database_Structure.png)
+
+### Data Quality
+![Student Data Quality](screenshots/02_Student_Data_Quality.png)
+
+### Marketing CPL Analysis
+![Marketing CPL](screenshots/03_Marketing_CPL_Analysis.png)
+
+### Course Performance
+![Course Performance](screenshots/04_Course_Performance.png)
+
+### City-wise Enrollment
+![City-wise Enrollment](screenshots/05_City_Wise_Enrollment.png)
+
+### Trainer Analysis
+![Trainer Analysis](screenshots/06_Trainer_Analysis.png)
+
+### Monthly Payment Trends
+![Monthly Payment Trends](screenshots/07_Monthly_Payment_Trends.png)
 
 
 \## Final Deliverable
-
-
 
 The final business insights report is available in the `reports` folder in both PDF and editable Word formats.
 
 
 
 \## Project Skills Demonstrated
-
 
 
 SQL Development | Data Profiling | Data Quality Validation | Data Cleaning | Relational Data Analysis | Business Intelligence | Analytical Thinking | Management Reporting
