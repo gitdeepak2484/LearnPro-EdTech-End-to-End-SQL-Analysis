@@ -1,0 +1,31 @@
+
+# Raw and processed datasets
+data/
+*.csv
+*.xlsx
+*.xls
+
+# Database backups and exports
+*.bak
+*.mdf
+*.ldf
+*.bacpac
+
+# Sensitive configuration
+.env
+.env.*
+*.config
+
+# Temporary files
+*.tmp
+*.log
+*.temp
+~$*
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+# IDE and local workspace
+.vscode/
+.vs/
